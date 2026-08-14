@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Код 7: Разпадът на Архива",
+  "short_name": "Код 7",
+  "description": "Математическа експедиция към 7. клас с Гео",
+  "lang": "bg",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#08152f",
+  "theme_color": "#08152f",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Нова експедиция", "short_name": "Нова игра", "url": "./" }
+  ]
+}
